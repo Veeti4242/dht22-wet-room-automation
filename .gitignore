@@ -1,0 +1,5 @@
+secrets.py
+__pycache__/
+fan_state.json
+fan_state.json.tmp
+*.Zone.Identifier
